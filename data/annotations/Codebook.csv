@@ -1,0 +1,25 @@
+﻿key,code,type,definition
+T,TRIGGER,Point event,Public mishap or exposure
+E,DISPLAY,State event,First through last qualifying cue
+D,HEAD_DOWN,State event,Visible lowering of head until return or cut
+A,APOLOGY,Point event,Target apologizes for the incident
+H,SELF_HUMOR,Point event,Target jokes about own mishap
+S,SUPPORT,Point event,"Other reassures, defends or helps target"
+R,RIDICULE,Point event,Other mocks the target over the incident
+X,EXCLUDE,Point event,Other actively blocks participation
+U,UNCLEAR,Point event,Mixed or ambiguous directed response
+V,RETURN,Point event,Target initiates a relevant contribution
+B,UPTAKE,Point event,Partner responds to that contribution
+C,CUT,Point event,Loss of evidence or continuity
+M,SMILE,State event,Mouth corners visibly rise. Stop when relaxed or hidden. Exclude speech movement alone.
+G,GAZE_AVERSION,State event,Visible gaze shifts away from a partner. Stop on renewed social gaze or loss of view. Exclude blinks and task-only looks.
+F,FACE_TOUCH,State event,"Hand touches own face or forehead. Stop at release. Flag grooming. Exclude neck, hair alone and objects."
+I,HESITATION,State event,"Audible filler, repeated fragment or abandoned word. Stop at resumption or abandonment. Silence alone is insufficient."
+L,LAUGHTER,State event,Audible character laugh. Stop at last distinct pulse or masking. Exclude audience sound.
+N,NECK_TOUCH,State event,Hand contacts own neck. Stop on release or loss of view.
+K,MOUTH_COVER,State event,Hand or object visibly shields mouth. Stop when uncovered or out of view.
+,SCREEN,Point event,Review segment starts. End at next segment or media end.
+,POSE_CHANGE,Point event,"Frame count category changes. 0, 1 or 2+ poses with both shoulders visible."
+,MELD_LINE,Point event,Utterance onset in MELD metadata. Check speaker and timing separately.
+,NEUTRAL,Point event,Observable response with neither support nor derision.
+,SHARED,Point event,Linked contribution to a shared task beyond direct discussion of the mishap. Provisional.

@@ -1,0 +1,235 @@
+﻿episode,case,subject,code,start,stop,frame_start,frame_stop,note
+11,E11_003,Monica,TRIGGER,236.32,,5664,,Suggests gossiping less.
+11,E11_003,Monica,HESITATION,238.18,238.55,5709,5718,Filler before recommending less gossip. Partner cue before the denial.
+11,E11_003,Rachel,HESITATION,239.55,240.1,5742,5755,Interrupted opening syllable before denial.
+11,E11_003,Rachel,DISPLAY,239.55,241.35,5742,5785,Brief false start and denial. May reflect indignation.
+11,E11_003,Joey,UNCLEAR,241.42,,5787,,Third party. Do not assign to Monica.
+11,E11_003,Chandler,UNCLEAR,241.42,,5787,,Third party. Do not assign to Monica.
+11,E11_003,Joey,LAUGHTER,241.42,242.6,5787,5815,Character chuckles before audience swell. Boundary approximate.
+11,E11_003,Chandler,LAUGHTER,241.42,242.6,5787,5815,Character chuckles before audience swell. Boundary approximate.
+11,E11_003,Rachel,RETURN,244.3,,5856,,Elaborates on her own behaviour. Same topic.
+11,E11_003,Rachel,HESITATION,244.35,244.8,5857,5868,Abandoned opening fragment on resuming her defence.
+11,E11_003,Monica,UPTAKE,257.6,,6175,,"Answers Rachel’s comparison with a reporter by challenging the analogy. Same dispute, no broader participation."
+11,E11_003,Rachel,RETURN,262.37,,6289,,Defends the gossip with an emphatic gesture. Same topic.
+11,E11_004,Joey,TRIGGER,299.8,,7186,,Joey addresses Chandler and gestures while asking about the surname. Ross stands behind.
+11,E11_004,Chandler,HESITATION,306.45,307.25,7346,7365,Restarts the explanation about hearing the name.
+11,E11_004,Chandler,DISPLAY,304.72,308.1,7304,7386,Repeated denial and restarted explanation. The wager explains restraint.
+11,E11_004,Other,UNCLEAR,311.12,,7458,,Incredulous interjection during camera movement. Ross possible but attribution unresolved.
+11,E11_004,Joey,UNCLEAR,312.9,,7501,,Questions where Chandler heard it. Further challenge follows around 314.62. Teasing possible.
+11,E11_004,Chandler,FACE_TOUCH,309.1,313.6,7409,7517,Fingers remain against temple through the move toward the sofa. Release approximate.
+11,E11_001,Ross,TRIGGER,570.7,,13682,,Noise from the sofa or clothing while sitting with Elizabeth.
+11,E11_001,Elizabeth,UNCLEAR,581.6,,13943,,Approximate change in existing smile. Cannot establish a new directed response.
+11,E11_001,Ross,DISPLAY,579.62,582.45,13895,13963,Volunteers an explanation. Heat also explains discomfort.
+11,E11_001,Ross,SMILE,581.7,582.5,13945,13965,Mouth corners lift as the explanation ends.
+11,E11_001,Elizabeth,SMILE,581.6,583.5,13943,13988,Already smiling earlier. Only a possible increase is delimited here. Onset left censored.
+11,E11_001,Ross,RETURN,584.15,,14004,,Asks to use the bathroom.
+11,E11_001,Ross,HESITATION,584.38,584.66,14010,14016,First audible filler. Gap before restart omitted.
+11,E11_001,Ross,FACE_TOUCH,585.55,586.05,14038,14050,Fingers at temple during request. Heat is an alternative.
+11,E11_001,Ross,HESITATION,585.5,586.16,14036,14052,Restart during bathroom request. Separate from explanation.
+11,E11_001,Elizabeth,UPTAKE,587.76,,14091,,Audible permission after his request. Ordinary reply.
+11,E11_001,Ross,HEAD_DOWN,588.8,589.5,14116,14132,Getting up. Task movement excluded from display evidence.
+11,E11_001,Elizabeth,NEUTRAL,630.27,,15110,,Calls to Ross about the film after he has left the sofa. Separate follow-up through door. A brief acknowledgement does not confirm joint viewing.
+11,E11_001,Ross,RETURN,632.42,,15161,,"Acknowledges film prompt from bathroom. Separate follow-up after departure, outside primary participation scoring."
+11,E11_005,Phoebe,TRIGGER,672.13,,16113,,Asks whether Joey has studied chord names.
+11,E11_005,Phoebe,UNCLEAR,678.55,,16267,,Exclamation before denial. May continue her accusation. Timing unresolved.
+11,E11_005,Joey,GAZE_AVERSION,677.7,678.94,16247,16277,Visible averted gaze only. Edit hides onset or return. Direction change uncertain.
+11,E11_005,Joey,HESITATION,680.66,681.1,16318,16329,Repeated pronoun before denial.
+11,E11_005,Joey,DISPLAY,677.7,682.55,16247,16363,Start at visible withdrawal on reverse shot. Broken denial follows. Disagreement plausible.
+11,E11_005,Phoebe,UNCLEAR,682.72,,16367,,Disputes his interpretation of the teaching rule.
+11,E11_005,Joey,RETURN,684.6,,16412,,"Disagrees about her method, still discussing the dispute."
+11,E11_006,Elizabeth,TRIGGER,967.93,,23206,,Questions the long absence through the door.
+11,E11_006,Ross,DISPLAY,977.02,979.89,23424,23492,Requests that the lights be turned off. Voice only. Concealment plausible.
+11,E11_006,Elizabeth,NEUTRAL,981.98,,23542,,Declines request. No clear mockery or exclusion.
+11,E11_006,Ross,DISPLAY,991.4,994.4,23768,23840,Shields himself at the doorway. Continuation of the same incident. Cut hides end.
+11,E11_006,Elizabeth,UNCLEAR,995.0,,23855,,Open mouth and forward movement visible on reverse shot. Earlier high sound blends with the audience. Later spoken exclamation follows.
+11,E11_006,Elizabeth,UNCLEAR,995.79,,23874,,Later exclamation. Does not replace prior refusal.
+11,E11_006,Elizabeth,MOUTH_COVER,996.35,998.1,23887,23929,Hand shields mouth after reveal until change of view. Surprise possible.
+11,E11_006,Ross,RETURN,998.58,,23940,,Explains the predicament.
+11,E11_006,Ross,DISPLAY,998.4,1002.1,23936,24025,"Shielding still visible on return to Ross through transition. Continuation of doorway exposure, not a new incident."
+11,E11_006,Other,CUT,1002.2,,24027,,Scene ends without a visible return to shared activity.
+11,E11_007,Phoebe,TRIGGER,1007.55,,24156,,Refers sarcastically to the earlier teaching dispute.
+11,E11_007,Joey,HESITATION,1015.6,1017.1,24349,24385,Stops after beginning his account.
+11,E11_007,Joey,APOLOGY,1017.1,,24385,,Apologises for disparaging her teaching method.
+11,E11_007,Joey,HESITATION,1018.85,1020.05,24426,24455,Repeated preposition in apology.
+11,E11_007,Joey,HESITATION,1023.0,1023.6,24526,24540,Repeats conjunction before his request.
+11,E11_007,Joey,HEAD_DOWN,1025.15,1026.35,24578,24606,Brief dip while asking to resume lessons. Camera angle changes near the transition.
+11,E11_007,Joey,DISPLAY,1015.3,1026.56,24341,24611,Interrupted apology and request. Guilt about the earlier insult is plausible.
+11,E11_007,Joey,HESITATION,1027.02,1027.61,24622,24636,Repeated conjunction during renewed commitment. Same exchange.
+11,E11_007,Phoebe,SUPPORT,1033.5,,24778,,Retrieves the guitar and offers it. Acceptance inferred from the ensuing handover. Onset approximate.
+11,E11_007,Phoebe,SHARED,1039.56,,24923,,Offers guitar for playing. Linked to acceptance at 1042.5. Possible shared task.
+11,E11_007,Joey,RETURN,1039.87,,24930,,Asks whether he is ready to play.
+11,E11_007,Phoebe,UPTAKE,1041.2,,24962,,Audible assent.
+11,E11_007,Joey,SHARED,1042.5,,24993,,Takes the guitar. This task is distinct from the apology.
+11,E11_007,Joey,SMILE,1042.5,1045.2,24993,25058,"Broad smile during handover, after the display."
+11,E11_007,Joey,HEAD_DOWN,1044.35,1045.55,25038,25067,Looks down as he takes the instrument. Task-related.
+11,E11_007,Joey,TRIGGER,1050.85,,25194,,Guitar falls during playing. Separate borderline incident after lesson resumes. No new DISPLAY counted. Physical discomfort and attention to instrument are alternatives.
+11,E11_007,Joey,HEAD_DOWN,1061.25,1064.2,25443,25514,Dips after sitting with hands together. Looks toward the fallen guitar. Exclude from apology display.
+11,E11_007,Joey,RETURN,1065.35,,25541,,Asks if the chord was correct. A request for evaluation during the resumed lesson.
+11,E11_007,Phoebe,UPTAKE,1067.22,,25586,,Brief negative answer to the chord question. No evidence of derision.
+11,E11_007,Joey,SMILE,1066.35,1067.43,25565,25591,"Mouth corners rise during the question before the correction. They relax as Joey turns down. Later guitar mishap, separate from apology."
+11,E11_007,Joey,HEAD_DOWN,1067.58,1069.25,25595,25635,Head turns down after answer. Possible disappointment or attention to the instrument.
+11,E11_002,Monica,TRIGGER,1079.62,,25883,,Mentions the trousers in front of the group.
+11,E11_002,Rachel,MOUTH_COVER,1086.25,1087.2,26042,26065,Hand at mouth before cut. Bystander cue only.
+11,E11_002,Ross,HEAD_DOWN,1088.5,1090.2,26096,26137,Turns down to the trousers. Possible object-directed action.
+11,E11_002,Ross,DISPLAY,1086.38,1092.46,26046,26191,Public negative self-assessment. Frustration is plausible.
+11,E11_002,Other,SUPPORT,1093.68,,26221,,Multiple voices challenge the negative self-assessment. Individual attribution uncertain.
+11,E11_002,Ross,RETURN,1096.51,,26288,,Directs attention to his appearance. Still discussing the incident.
+11,E11_002,Chandler,MOUTH_COVER,1100.5,1102.7,26384,26437,Possible hand over mouth. Partly obscured. Exclude from response classification.
+11,E11_002,Monica,SUPPORT,1104.73,,26486,,Later shows the drawing to reframe his appearance.
+11,E11_002,Ross,HEAD_DOWN,1110.1,1115.5,26614,26744,"Inspects the drawing. Task movement, end approximate."
+11,E11_002,Ross,RETURN,1116.4,,26765,,Raises the trousers again. Same incident.
+11,E11_002,Ross,HESITATION,1116.3,1117.24,26763,26785,Broken causal connective when returning to the trousers.
+11,E11_002,Monica,UPTAKE,1120.49,,26863,,Responds to his concern about the trousers with reassurance. Later individual turn.
+11,E11_002,Monica,SUPPORT,1120.49,,26863,,Same reassurance as uptake. Do not count twice.
+11,E11_002,Ross,HESITATION,1133.05,1133.54,27165,27176,Repeated pronoun before describing an alternative pair. Later elaboration.
+11,E11_002,Ross,HESITATION,1134.2,1135.8,27192,27230,Repeated preposition during later explanation. No fresh trigger.
+12,E12_001,Chandler,TRIGGER,244.88,,5870,,Audio. Begins explaining the prior encounter
+12,E12_001,Chandler,GAZE_AVERSION,245.15,246.94,5876,5919,"Looks away from Monica toward the counter and redirects to her. Same movement as the dip, count once."
+12,E12_001,Chandler,DISPLAY,246.309,247.185,5904,5925,Dip and arrested gesture. Audible pause after a completed phrase. Right boundary censored
+12,E12_001,Chandler,HEAD_DOWN,246.309,247.185,5904,5925,Second small chin dip ending at last frame before reverse angle. Recovery obscured
+12,E12_001,Chandler,CUT,247.227,,5926,,Reverse angle hides the end of the target display. Dialogue remains continuous
+12,E12_001,Monica,UNCLEAR,247.227,,5926,,Visual. First view of directed questioning look. Actual onset hidden
+12,E12_001,Chandler,RETURN,249.67,,5985,,Verbal. Begins substitute venue after the pause
+12,E12_001,Chandler,SELF_HUMOR,249.67,,5985,,"Verbal. Comic repair of his own admission, possibly a cover story"
+12,E12_001,Monica,UNCLEAR,251.481,,6028,,Visual. Same smile as uptake. Meaning unclear
+12,E12_001,Monica,UPTAKE,251.481,,6028,,"Visual. Smile broadens after correction, tentative uptake"
+12,E12_001,Monica,SMILE,251.4,252.85,6026,6061,Mouth corners rise following the correction. The shot changes while she is smiling.
+12,E12_001,Chandler,SHARED,253.28,,6071,,Introduces plans for a racket. Possible continuation of cover story.
+12,E12_001,Monica,SHARED,255.24,,6118,,Questions tennis plans. Linked to racket turn. Participation provisional.
+12,E12_002,Janice,TRIGGER,612.1,,14674,,Audio. Enters addressing Ross with his scarf. Same reveal as E12_003
+12,E12_003,Janice,TRIGGER,612.1,,14674,,Same entrance as E12_002 discloses the connection to Ross. Group turns toward him before he raises his hand.
+12,E12_002,Janice,HESITATION,613.42,613.6,14706,14710,Delivery breaks off as she notices the group. Crowd noise masks the exact end.
+12,E12_002,Janice,SMILE,617.01,617.64,14792,14807,Smiling when the camera returns. Scarf hides the mouth.
+12,E12_002,Janice,MOUTH_COVER,617.64,619.55,14807,14853,"Pulls scarf across lower face, then lowers it. No direct skin contact inferred."
+12,E12_002,Janice,HEAD_DOWN,617.555,619.849,14805,14860,Face lowers behind scarf then rises
+12,E12_002,Janice,SMILE,619.68,621.25,14856,14894,Smile visible again as scarf lowers. A single smile could span the occlusion.
+12,E12_002,Janice,DISPLAY,613.42,621.49,14706,14899,Speech trails off under crowd sound. Scarf shielding and face dip follow across reaction shots. Ends at greeting
+12,E12_002,Janice,SMILE,622.28,623.64,14918,14951,Smiles after greeting. Reverse shot interrupts.
+12,E12_002,Janice,LAUGHTER,622.52,623.64,14924,14951,Character laugh is audible and visible before the audience swells. Tail obscured.
+12,E12_003,Rachel,UNCLEAR,624.5,,14972,,"Turns toward Ross with others before the display. Reaction to entry, ineligible as a response to his later gesture."
+12,E12_003,Ross,DISPLAY,625.438,627.69,14994,15048,"Borderline only. Mouth opens, hand rises and drops. No intelligible false start above applause and music. Do not code HESITATION. Exclude in stricter analysis."
+12,E12_003,Ross,CUT,628.524,,15068,,Fade to black interrupts follow-up. Recovery missing
+12,E12_002,Janice,HESITATION,631.12,631.52,15130,15140,False start on first acknowledgment after the fade.
+12,E12_002,Janice,HESITATION,632.3,632.75,15159,15169,Second broken opening after a separate pause.
+12,E12_003,Ross,HEAD_DOWN,638.65,639.36,15311,15328,"Head tilts and lowers toward raised hand. Ends at edit. Later gesture during Janice’s explanation, possible grooming."
+12,E12_002,Rachel,UNCLEAR,642.48,,15403,,Dry reply to the explanation while looking toward Ross. Addressee uncertain.
+12,E12_003,Ross,HEAD_DOWN,644.57,646.42,15453,15497,Head lowered as hand leaves ear on return shot. Onset hidden by edit. Later context only.
+12,E12_002,Janice,DISPLAY,646.52,650.86,15499,15604,Explicitly asks others to withhold judgement. Later continuation after edit. Do not reset first response.
+12,E12_002,Phoebe,SUPPORT,651.02,,15607,,Direct reassurance in reply to Janice asking the group not to judge her.
+12,E12_002,Janice,RETURN,653.39,,15664,,Acknowledges the reassurance then addresses Ross. No clear answering turn by Phoebe.
+12,E12_002,Janice,LAUGHTER,661.87,664.15,15867,15922,Distinctive character laugh during later exchange. End masked by audience.
+12,E12_003,Ross,HESITATION,671.08,671.72,16088,16104,Repeats the pronoun while addressing the group after the fade.
+12,E12_003,Phoebe,UNCLEAR,673.28,,16141,,Joke about the couple. Intent could be playful or derisive.
+12,E12_003,Ross,RETURN,677.74,,16248,,"Answers the joke. Rachel speaks next, not Phoebe."
+12,E12_003,Rachel,UNCLEAR,680.57,,16316,,Questions Ross about the pairing.
+12,E12_003,Joey,UNCLEAR,682.36,,16359,,Starts defending Ross then questions his judgment. Mixed function.
+12,E12_003,Ross,HESITATION,696.95,697.72,16709,16727,Repeated contracted opening while defending relationship. Same disclosure as Janice.
+12,E12_003,Ross,HESITATION,699.55,700.33,16771,16790,Second repeated pronoun during defence.
+12,E12_004,Rachel,TRIGGER,730.58,,17515,,Audio. Says she knows about the relationship
+12,E12_004,Monica,LAUGHTER,756.09,756.39,18127,18134,Brief voiced chuckle between the hesitant opening and deflection.
+12,E12_004,Monica,SMILE,755.86,757.42,18121,18158,Corners lift while handling bag. Speech partly obscures the offset.
+12,E12_004,Monica,DISPLAY,752.023,758.696,18029,18189,First clear view looking away. Hesitant vocalisation near 755.4. Eye contact resumes. Left boundary uncertain
+12,E12_004,Monica,HESITATION,761.98,762.55,18268,18281,Abandons one opening and starts a different phrase.
+12,E12_004,Rachel,UNCLEAR,764.52,,18329,,Explains hanging up. Direct challenge to the denial with unclear social function.
+12,E12_004,Rachel,HESITATION,764.52,765.04,18329,18341,Interrupted opening to challenge. Partner cue only.
+12,E12_004,Monica,RETURN,769.22,,18441,,Counters the account by describing what Rachel would have heard.
+12,E12_004,Monica,LAUGHTER,770.98,771.52,18484,18496,Short chuckle during the explanation.
+12,E12_004,Monica,SMILE,770.47,772.2,18471,18513,Visible grin during her explanation.
+12,E12_004,Monica,HESITATION,771.89,772.36,18505,18517,Repeats the opening of the next clause.
+12,E12_004,Rachel,UPTAKE,776.94,,18626,,Asks for clarification about the improvised nickname.
+12,E12_004,Monica,LAUGHTER,780.2,780.55,18705,18713,Brief vocal laugh before giving her account. Offset approximate.
+12,E12_004,Monica,GAZE_AVERSION,794.52,795.78,19048,19078,"Turns eyes and face away from Rachel while laughing, then turns back."
+12,E12_004,Monica,SMILE,793.72,798.69,19029,19148,Smile broadens into exaggerated laughter. Dissolve hides the end.
+12,E12_004,Monica,NECK_TOUCH,797.64,798.69,19123,19148,Hand reaches the back of her neck. Contact still visible at transition.
+12,E12_004,Monica,DISPLAY,794.315,798.694,19043,19148,Continuation only. Exaggerated laugh followed by head dip and hand to back of neck
+12,E12_004,Monica,HEAD_DOWN,796.818,798.694,19103,19148,Head drops and remains lowered through the transition
+12,E12_004,Monica,LAUGHTER,794.4,798.71,19045,19148,Audible repeated laughter aligned with jaw movement. Audience joins.
+12,E12_004,Monica,CUT,798.903,,19153,,Dissolve interrupts later bout. Do not create another incident
+12,E12_005,Doug,TRIGGER,918.25,,22014,,Earlier challenge about the joke precedes Chandler’s first stammer. Further challenge at 924.24. Same incident.
+12,E12_005,Chandler,HESITATION,920.74,921.68,22074,22097,Repeated pronoun before Doug challenges him. Context outside display.
+12,E12_005,Doug,TRIGGER,924.24,,22158,,Audio. Challenges the answer about the joke
+12,E12_005,Monica,SUPPORT,927.114,,22227,,Visual. Arm begins reaching toward him. Contact follows
+12,E12_005,Chandler,HESITATION,926.86,927.3,22221,22231,Repeated pronoun and abandoned clause immediately before Monica intervenes.
+12,E12_005,Monica,SUPPORT,927.44,,22235,,Verbal. Direct address heard after the interrupted phrase
+12,E12_005,Chandler,GAZE_AVERSION,926.55,927.86,22213,22245,"Eyes shift down from Doug, then to Monica. Linked to the same head dip."
+12,E12_005,Chandler,DISPLAY,926.572,927.907,22214,22246,"False start, head drop and unfinished clause. Ends on turn toward Monica"
+12,E12_005,Chandler,HEAD_DOWN,926.572,927.907,22214,22246,Chin drops toward table then rises toward Monica
+12,E12_005,Monica,SUPPORT,928.99,,22272,,Verbal. Offers a misunderstanding as a face-saving account
+12,E12_005,Chandler,RETURN,932.46,,22355,,Verbal. Asks for confirmation
+12,E12_005,Monica,UPTAKE,933.37,,22377,,Verbal. Affirms through audience laughter
+12,E12_005,Monica,HESITATION,936.32,936.66,22448,22456,Repeated pronoun. Part of intervention. Performance plausible.
+12,E12_005,Monica,HESITATION,939.08,939.89,22514,22533,Repeated verb while describing coffee. Part of intervention. Performance plausible.
+12,E12_005,Monica,HESITATION,941.4,941.87,22570,22581,Repeated question word. Part of intervention. Performance plausible.
+12,E12_005,Monica,HESITATION,943.63,944.35,22623,22640,Repeated verb while explaining joke. Part of intervention. Performance plausible.
+12,E12_005,Chandler,RETURN,948.85,,22748,,Signals he understands the joke after Monica explains it. Directed to Monica. Doug remains the original partner.
+12,E12_005,Monica,LAUGHTER,949.95,952.25,22775,22830,Joint performed laughter. Voices blend with audience. Individual edges approximate. No ridicule inferred.
+12,E12_005,Chandler,LAUGHTER,949.95,952.25,22775,22830,Joint performed laughter. Voices blend with audience. Individual edges approximate. No ridicule inferred.
+12,E12_005,Chandler,RETURN,954.53,,22884,,Thanks Monica for intervening. Directed to helper rather than Doug.
+12,E12_005,Monica,UPTAKE,955.38,,22905,,Acknowledges helping Chandler. This closes the intervention.
+12,E12_005,Chandler,LAUGHTER,956.93,958.45,22942,22978,Chuckles beside Monica after thanking her. Crowd masks some pulses.
+12,E12_005,Chandler,SMILE,954.95,959.3,22894,22999,Smiles after turning toward Monica and through chuckle. Bounds approximate.
+12,E12_005,Monica,SMILE,954.95,960.42,22894,23026,Smiling through the thank-you exchange. Onset obscured by angle. Later performance follows.
+12,E12_006,Monica,TRIGGER,1031.58,,24732,,Audio. Recognises Rachel on emerging from bedroom
+12,E12_008,Monica,TRIGGER,1036.4,,24847,,Audio. Questions why Rachel is there
+12,E12_006,Monica,HESITATION,1036.41,1037.32,24847,24869,Multiple repeated starts while asking why Rachel is there. Earlier than the cleaning explanation.
+12,E12_008,Rachel,FACE_TOUCH,1041.19,1041.53,24962,24970,Fingers cross forehead while moving hair. Exclude grooming from display evidence.
+12,E12_008,Rachel,HESITATION,1040.95,1041.87,24956,24978,Aborts and repeats the start of the verb while explaining the lamp.
+12,E12_008,Rachel,HESITATION,1044.74,1045.69,25047,25070,Filled pause breaks the explanation before she mentions books.
+12,E12_008,Rachel,DISPLAY,1040.08,1048.86,24935,25146,"Halting cover story, face-level hand movement, renewed hesitation and final short voiced laugh before audience swell"
+12,E12_008,Rachel,LAUGHTER,1048.48,1048.91,25137,25147,Short vocal laugh before the audience response.
+12,E12_008,Rachel,SMILE,1048.42,1049.16,25135,25153,Smile accompanies laugh. Camera switches to Monica.
+12,E12_008,Monica,UNCLEAR,1050.8,,25192,,Verbal. Accepts the account with a bright repeated assessment. Intent ambiguous
+12,E12_008,Rachel,RETURN,1051.77,,25216,,"Verbal. Brief affirmative answer, minimal contribution"
+12,E12_008,Monica,UNCLEAR,1051.98,,25221,,Verbal. Same repeated assessment as uptake
+12,E12_008,Monica,UPTAKE,1051.98,,25221,,Verbal. Repeats assessment immediately after Rachel answers. Turn continuation also possible
+12,E12_006,Monica,HESITATION,1052.62,1052.97,25236,25245,Audible filler at the end of the repeated assessment.
+12,E12_008,Monica,SMILE,1049.22,1053.3,25155,25252,Smiling when the shot returns. Smile subsides as she looks down. One interval shared with the next exchange.
+12,E12_006,Monica,GAZE_AVERSION,1052.95,1054.36,25244,25278,Looks down away from Rachel before looking back. Same dip as HEAD_DOWN.
+12,E12_006,Monica,HEAD_DOWN,1052.948,1054.408,25244,25279,Head lowers then lifts to face Rachel
+12,E12_006,Monica,HESITATION,1054.15,1054.63,25273,25284,Restarts explanation of her presence in the bedroom.
+12,E12_006,Monica,DISPLAY,1052.948,1057.87,25244,25362,"Gaze drops during filler, restart and audible break before cleaning claim"
+12,E12_006,Monica,HESITATION,1055.94,1057.87,25316,25362,"Filler, audible breath and abandoned syllable before the cleaning claim."
+12,E12_006,Rachel,UNCLEAR,1058.954,,25388,,Open mouth at reverse angle. No discrete vocal turn here. Do not infer onset.
+12,E12_006,Monica,RETURN,1060.45,,25424,,Verbal. Adds payment detail
+12,E12_006,Rachel,UNCLEAR,1062.26,,25467,,"Verbal. Same exclamation as uptake, ambiguous function"
+12,E12_006,Rachel,UPTAKE,1062.26,,25467,,Verbal. Distinct exclamation following payment claim
+12,E12_006,Rachel,HESITATION,1063.24,1064.21,25491,25514,Repeats phrase while responding to payment claim.
+12,E12_006,Rachel,SMILE,1065.78,1067.05,25552,25582,Smiles while responding to the cover story. Shot changes.
+12,E12_006,Monica,SMILE,1067.13,1067.66,25584,25597,Visible smile subsides as she looks down.
+12,E12_006,Monica,FACE_TOUCH,1068.25,1068.66,25611,25621,Right fingertips brush the forehead and temple.
+12,E12_006,Monica,GAZE_AVERSION,1067.62,1068.73,25596,25622,Looks away from Rachel then returns her gaze during the next explanation.
+12,E12_006,Monica,HEAD_DOWN,1067.72,1068.73,25598,25622,Second dip during the explanation of her work. Same motion as gaze change.
+12,E12_006,Monica,FACE_TOUCH,1069.16,1069.45,25633,25640,"Other hand crosses forehead, then releases."
+12,E12_006,Monica,HESITATION,1070.07,1071.3,25654,25684,Audible filler and interrupted flow before changing her account of work.
+12,E12_006,Monica,SMILE,1072.04,1073.3,25702,25732,Broad smile as she gestures toward the bedroom.
+12,E12_006,Rachel,SMILE,1074.62,1075.65,25764,25788,Smile in departure exchange. No fresh display.
+12,E12_006,Rachel,HESITATION,1078.32,1078.8,25852,25864,Filler while preparing to leave.
+12,E12_006,Monica,SMILE,1081.95,1083.0,25939,25965,Smiles during exit exchange. Cover story continues.
+12,E12_006,Monica,SMILE,1084.9,1086.0,26010,26036,Smile returns. End approximate at change in view.
+12,E12_006,Rachel,RETURN,1092.02,,26181,,Congratulates Monica on the supposed job and hugs her. Still maintaining the same explanation.
+12,E12_009,Janice,TRIGGER,1175.22,,28176,,Audio. Direct criticism of repeated complaining
+12,E12_009,Ross,HEAD_DOWN,1180.534,1182.536,28303,28351,Chin lowers while facing away and rises into the question
+12,E12_009,Ross,HESITATION,1182.3,1182.56,28345,28352,Aborted opening before request for clarification.
+12,E12_009,Ross,GAZE_AVERSION,1180.51,1183.43,28302,28372,Shifts gaze from Janice down and then back toward her. Linked to head movement.
+12,E12_009,Janice,FACE_TOUCH,1179.03,1184.4,28267,28396,Rests cheek on hand. Posture only. Not a response to Ross.
+12,E12_009,Ross,DISPLAY,1180.367,1186.92,28299,28456,"Turns away, lowers gaze and twice breaks off before restarting the question"
+12,E12_009,Ross,HESITATION,1184.79,1186.92,28405,28456,Begins a word then restarts after a break.
+12,E12_009,Janice,UNCLEAR,1192.05,,28579,,Vocal confirmation answers his question. No clear helping or mocking intent.
+12,E12_009,Ross,RETURN,1195.38,,28659,,Reformulates the criticism as a question about annoying Janice.
+12,E12_009,Janice,UPTAKE,1208.44,,28972,,Answers that reformulation directly.
+12,E12_009,Janice,SUPPORT,1215.34,,29137,,Checks on his well-being later. Does not replace the first response.
+12,E12_009,Ross,RETURN,1216.88,,29174,,Answers later welfare check. Still addressing the breakup.
+12,E12_007,Ross,TRIGGER,1253.18,,30045,,Audio. Introduces discomfort about his disclosure
+12,E12_007,Ross,HEAD_DOWN,1253.19,1254.733,30045,30082,Looks down during repositioning then faces Chandler again
+12,E12_007,Ross,HESITATION,1255.28,1257.56,30095,30150,Filler and suspended disclosure before naming the relationship.
+12,E12_007,Ross,DISPLAY,1253.19,1258.83,30045,30180,"Downward glance, clasped hands and interrupted preface. Repeated article resolves as he names the relationship"
+12,E12_007,Ross,HESITATION,1258.13,1258.84,30163,30180,Repeats article before completing the disclosure.
+12,E12_007,Chandler,UNCLEAR,1261.22,,30238,,Vocal. Audible chuckle with visible smile before crowd laughter. Mockery uncertain
+12,E12_007,Chandler,SMILE,1260.98,1263.4,30232,30290,Mouth corners rise before audible laughter. Camera cuts away.
+12,E12_007,Chandler,LAUGHTER,1261.22,1263.4,30238,30290,Chuckle then open laughter. Audience blends with the end.
+12,E12_007,Ross,RETURN,1264.96,,30327,,Verbal. Asks whether Chandler is angry
+12,E12_007,Ross,HESITATION,1264.98,1265.76,30328,30346,Restarts his question about anger.
+12,E12_007,Chandler,UPTAKE,1266.7,,30369,,Verbal. Responds by questioning why he would be angry
+12,E12_007,Ross,HESITATION,1271.3,1272.48,30479,30507,Filler and repeated opening while explaining rules.
+12,E12_007,Ross,HESITATION,1275.9,1276.46,30590,30603,Filler before another example.
+12,E12_007,Chandler,UNCLEAR,1290.35,,30936,,Offers forgiveness with a demand to remember it. Mixed later turn.

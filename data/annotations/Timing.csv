@@ -1,0 +1,17 @@
+﻿case,target,first_onset,first_stop,reaction,delta,classification,reason
+E11_001,Ross,579.62,582.45,581.6,-0.85,uncertain,Apparent smile increase only. Baseline smile predates account.
+E11_002,Ross,1086.38,1092.46,1093.68,1.22,after,"Group response, actor unresolved"
+E11_003,Rachel,239.55,241.35,241.42,0.07,uncertain,Overlapping audio sources near boundary
+E11_004,Chandler,304.72,308.1,311.12,3.02,after,First interjection audible. Speaker uncertain. Joey presses the point later.
+E11_005,Joey,677.7,682.55,678.55,-4.0,uncertain,Exclamation during possible display may continue the accusation. First clear reply to denial at 682.72.
+E11_006,Ross,977.02,979.89,981.98,2.09,after,Declines request through door
+E11_007,Joey,1015.3,1026.56,1033.5,6.94,after,Approximate start of guitar retrieval
+E12_001,Chandler,246.309,247.185,247.227,0.042,uncertain,Questioning look and smile are visible across edits. Verify that the smile answers the correction.
+E12_002,Janice,613.42,621.49,,,missing,"Fade leaves continuity uncertain. Rachel looks toward Ross. Phoebe later reassures Janice, who acknowledges her but turns to Ross."
+E12_003,Ross,625.438,627.69,,,missing,"Same reveal as 002. The fade hides immediate follow-up. Phoebe later jokes, Ross answers, Rachel takes the next turn."
+E12_004,Monica,752.023,758.696,764.52,5.824,after,"Rachel challenges the account, Monica counters, Rachel asks for clarification. The later dissolve does not erase this pair."
+E12_005,Chandler,926.572,927.907,927.114,-0.793,overlap,Overlap refers to the combined head dip and restart after Doug presses again. Using the earlier isolated stammer would change the result.
+E12_008,Rachel,1040.08,1048.86,1050.8,1.94,after,Rachel gives a minimal answer. The repeated assessment may be a continuation of the previous turn.
+E12_006,Monica,1052.948,1057.87,1058.954,1.084,uncertain,First visible open mouth only. Audible response at 1062.26 follows added detail.
+E12_009,Ross,1180.367,1186.92,1192.05,5.13,after,"Janice confirms, Ross reformulates and Janice answers. Later concern does not change the first response. Disbelief is plausible."
+E12_007,Ross,1253.19,1258.83,1261.22,2.39,after,"Chandler laughs, Ross asks about anger and Chandler replies. Intent of laughter is unclear."

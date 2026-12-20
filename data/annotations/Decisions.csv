@@ -1,0 +1,52 @@
+episode,frame,source_time,pose,track,nose_x,nose_y,earlier,consecutive,decision,evidence,crop_id
+12,1411,00:58.914,0,183,464.9,168.0,0,1,0,Hair crosses one eye but the extended neck and lifted chin support level or up,0
+12,7844,05:27.223,0,1165,916.1,245.7,1,0,1,Face inclines over the shirt collar with chin tucked,1
+12,8252,05:44.240,0,1187,601.4,208.2,0,1,0,Eyes lowered slightly but jaw remains forward above neck,2
+12,13539,09:24.752,0,1549,701.4,240.2,0,1,0,Brow contraction without a clear chin drop,3
+12,20495,14:14.876,0,2218,424.5,237.4,1,0,1,Chin draws toward neck and face points down,4
+12,22895,15:54.976,0,2374,530.8,250.4,0,1,0,Profile turned right with jaw projecting forward,5
+12,23116,16:04.193,0,2410,604.0,215.6,1,0,1,Chin recedes and face points toward lap,6
+12,23217,16:08.406,0,2411,430.6,183.1,0,1,0,Side turn with jaw still level,7
+12,25304,17:35.451,0,2582,578.1,215.5,0,1,0,Head upright despite a sideways glance,8
+12,25588,17:47.296,0,2588,652.2,195.0,0,1,0,Raised chin while smiling,9
+12,26980,18:45.354,0,2691,453.8,288.7,1,0,1,Forehead ahead of chin and nose angled toward chest,10
+12,28218,19:36.989,0,2736,789.5,260.1,0,1,0,Chin lifted with eyes shut during speech,11
+11,1670,01:09.716,0,214,684.3,279.7,0,1,1,Chin tucked between raised shoulders with face pitched down,12
+11,2737,01:54.219,0,405,589.1,234.4,0,1,?,Rear view obscures chin and foreground head interrupts contour,13
+11,4639,03:13.548,1,633,389.1,278.8,0,1,0,Face turns sideways with upright jaw,14
+11,5196,03:36.780,0,663,722.2,293.4,0,1,0,Leans toward speaker but jaw extends forward,15
+11,7960,05:32.062,0,1029,1191.0,203.8,1,0,1,Chin tucks toward necklace while smiling,16
+11,8328,05:47.410,0,1087,720.6,288.4,0,1,0,Lean toward partner without clear flexion at neck,17
+11,8615,05:59.381,1,1094,711.4,245.4,0,1,0,Side tilt with jaw still projecting,18
+11,8882,06:10.517,0,1117,737.3,235.2,1,0,1,Face inclined and chin close to neck above necklace,19
+11,9597,06:40.338,0,1210,394.2,347.7,1,0,1,Seated figure bends head toward pages,20
+11,9826,06:49.889,0,1235,735.5,263.0,0,1,0,Smile and eye narrowing with upright chin,21
+11,12044,08:22.398,0,1428,451.6,202.9,0,1,0,Level profile turned to speaker,22
+11,12575,08:44.546,0,1480,612.3,207.2,0,1,0,Head rolls sideways with gaze raised,23
+11,13025,09:03.314,1,1593,478.4,211.5,0,1,0,Hand at brow but nose and chin face forward,24
+11,14190,09:51.905,0,1807,573.5,446.0,1,0,1,Face tipped toward chest in close view,25
+11,15345,10:40.078,0,1847,695.4,252.9,1,0,1,Forward trunk lean with chin tucked relative to shoulders,26
+11,15434,10:43.790,0,1853,669.6,254.2,1,0,1,Forehead over lowered jaw and neck bent,27
+11,17952,12:28.811,0,2060,672.3,262.7,0,1,0,Side glance with chin forward beside phone,28
+11,18758,13:02.428,0,2095,671.3,259.2,1,0,1,Chin pulled inward toward collar beside handset,29
+11,18910,13:08.768,0,2099,552.4,228.0,0,1,0,Eyes nearly shut while jaw faces outward,30
+11,19340,13:26.702,0,2101,544.1,182.4,0,1,0,Forward speaking posture with chin above shoulders,31
+11,20416,14:11.581,0,2163,649.4,273.1,1,0,?,Motion blur obscures the chin against the handset,32
+11,20471,14:13.875,0,2163,599.8,214.3,1,0,1,Face points down over bottle and chin draws in,33
+11,21501,14:56.834,0,2210,700.4,233.7,0,1,0,Tilt to side with chin directed outward,34
+11,24280,16:52.742,0,2385,527.2,273.2,1,0,1,Chin lowered toward shoulder despite dim light,35
+11,24560,17:04.420,0,2414,709.7,253.8,0,1,1,Chin tucked and nose down between strands of hair,36
+11,24626,17:07.173,0,2428,723.7,240.5,0,1,?,Back of head hides facial orientation,37
+11,25232,17:32.448,0,2497,792.5,127.1,1,0,0,Raised chin while smiling,38
+11,26533,18:26.710,1,2622,1045.7,146.2,1,0,0,Eye narrowing without visible chin drop,39
+11,27110,18:50.776,1,2693,712.7,355.1,1,0,1,Chin lowered toward hand and collar,40
+11,27486,19:06.459,0,2731,673.7,182.2,1,0,0,Eyes to side with upright neck,41
+11,27805,19:19.763,0,2738,644.2,220.1,0,1,0,Eyes shut but face remains upright,42
+11,27834,19:20.973,0,2738,631.0,220.0,0,1,0,Turns toward listener with level jaw,43
+11,28371,19:43.370,0,2813,389.3,166.2,0,1,0,Closed eyes alone give no evidence of downward pitch,44
+11,28471,19:47.541,0,2822,670.2,237.5,1,0,1,Face pitched toward lap with jaw drawn back,45
+11,28730,19:58.344,0,2841,742.2,237.6,0,1,1,Chin recedes toward chest between curtains of hair,46
+11,29162,20:16.362,0,2853,563.6,293.4,0,1,0,Forward gaze with chin held out,47
+11,30107,20:55.776,0,2952,695.5,272.5,0,1,0,Upright neck despite partly closed eyes,48
+11,30758,21:22.928,0,3016,480.5,326.2,0,1,0,Brow furrow without downward inclination,49
+11,31358,21:47.953,0,3137,593.3,220.0,0,1,1,Profile reveals downward nose and flexed neck above hand,50

@@ -1,0 +1,64 @@
+# Interaction after an awkward moment
+
+**APEC-URP · KAIST · Research proposal and preliminary analysis**
+
+*Friends*, Season 5, Episodes 11 and 12
+
+When a character shows signs of embarrassment, does the original pair resume its activity more often after a practical offer than after reassurance alone?
+
+The pilot identified **16 candidate displays**. Only one original partner clearly offered a practical next step. No comparable reassurance-only case was available, so the difference in return rates remains undefined.
+
+[Case review](data/annotations/Case%20review.csv) · [Behavioural codebook](data/annotations/Codebook.csv)
+
+## From an interaction to a result
+
+1. **Identify the original pair.** Mark the public mishap and the shared activity in [BORIS](data/annotations/Reviewed.boris).
+2. **Describe the display.** Use the [codebook](data/annotations/Codebook.csv) to mark smiles, head dips, hesitations and other observable cues. Retain competing explanations.
+3. **Identify the first response.** Record who responded and when. Across 16 candidates, eight reactions began after the display and one overlapped it. Five timings were uncertain and two were missing. The only clear overlap involved a third person.
+4. **Check for a joint return.** Require a later task contribution by both partners. In case E11_007, Phoebe offers Joey a guitar. Their subsequent question and answer about a chord establish a separate exchange about the lesson. Counting the offer itself as success would bias the comparison.
+
+The [234 behavioural records](data/annotations/Events.csv) include multiple actions per case. Behavioural phases follow the action without fixed time limits.
+
+## Posture classification
+
+The separate ML task predicts whether a visible head inclines toward the chest. Each model trained on one episode and was evaluated on the other. Balanced accuracy averages sensitivity and specificity.
+
+| Test episode | Eligible poses | Previous logistic model | Boosted trees | Tree precision | Tree recall |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 11 | 29,130 | 79.69% | 79.83% | 51.20% | 82.29% |
+| 12 | 30,116 | 77.71% | 80.63% | 58.23% | 72.78% |
+
+The trees found 270 additional downward poses with 218 fewer false alerts in Episode 12. Episode 11 gained 78 detections at the cost of 206 additional false alerts. See [the full comparison](results/results.json) for all seven configurations.
+
+**Interpretation.** Posture flags guide footage review. They cannot establish embarrassment. All 63,950 source frames were processed computationally. Most reference labels came from consecutive 32 × 32 crops. [Native-scale checks of 51 disputed poses](data/annotations/Decisions.csv) retained 19 down, 29 level or up and three unclear. Independent student coding remains pending. Both episodes informed model selection, so performance on a new episode is still unknown.
+
+## Reproduce the analysis
+
+Use Python 3.12. The pipeline starts from stored MediaPipe measurements, image features and visual ratings. The raw episodes are excluded. For a notebook workflow, download [posture.ipynb](notebooks/posture.ipynb) and open it in Colab. It contains the inputs and can be run on CPU. The notebook is large and may exceed GitHub’s preview limit.
+
+```sh
+python -m venv .venv
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+# macOS or Linux instead
+# source .venv/bin/activate
+
+python -m pip install -r requirements.txt
+python tests/test_study.py
+python run.py
+python tests/test_study.py --rebuilt
+```
+
+The first check uses the archived results. The second checks the rebuilt tables and compares the metrics with the archive. The reference run used Windows and Python 3.12. Numerical differences across platforms can affect the strict comparison.
+
+## Repository guide
+
+| Location | Contents |
+| --- | --- |
+| [data/annotations](data/annotations/) | BORIS project, coding rules, events, timing and review decisions |
+| [data/features](data/features/) | Saved landmarks, image descriptors and label reconstruction inputs |
+| [src](src/) | Adjacent-frame matching, feature construction and model comparison |
+| [results](results/) | Reference metrics, individual pose labels and frame timelines |
+| [Data guide](DATA.md) | File keys, units, exclusions and instructions for relinking footage |
+
+The project is preliminary research. Keep the repository private while the team reviews the material. Access to the repository does not grant rights to distribute the source episodes.

@@ -1,0 +1,198 @@
+{
+  "11": {
+    "tiles": 38673,
+    "poses": 36741,
+    "visual": {
+      "?": 6507,
+      "0": 23375,
+      "1": 6859,
+      "no_pose": 1932
+    },
+    "usable": 29130,
+    "positive": 6520,
+    "prior": {
+      "tn": 17702,
+      "fp": 4908,
+      "fn": 1233,
+      "tp": 5287,
+      "BA": 79.69,
+      "precision": 51.86,
+      "recall": 81.09,
+      "F1": 63.26,
+      "unchanged_BA": 79.71
+    },
+    "corrected": {
+      "tn": 17704,
+      "fp": 4906,
+      "fn": 1235,
+      "tp": 5285,
+      "BA": 79.68,
+      "precision": 51.86,
+      "recall": 81.06,
+      "F1": 63.25,
+      "unchanged_BA": 79.7
+    },
+    "native": {
+      "tn": 17127,
+      "fp": 5483,
+      "fn": 1181,
+      "tp": 5339,
+      "BA": 78.82,
+      "precision": 49.33,
+      "recall": 81.89,
+      "F1": 61.57,
+      "unchanged_BA": 78.84
+    },
+    "temporal": {
+      "tn": 17712,
+      "fp": 4898,
+      "fn": 1221,
+      "tp": 5299,
+      "BA": 79.81,
+      "precision": 51.97,
+      "recall": 81.27,
+      "F1": 63.4,
+      "unchanged_BA": 79.83
+    },
+    "combined": {
+      "tn": 17501,
+      "fp": 5109,
+      "fn": 1178,
+      "tp": 5342,
+      "BA": 79.67,
+      "precision": 51.11,
+      "recall": 81.93,
+      "F1": 62.95,
+      "unchanged_BA": 79.69
+    },
+    "tree": {
+      "tn": 17496,
+      "fp": 5114,
+      "fn": 1155,
+      "tp": 5365,
+      "BA": 79.83,
+      "precision": 51.2,
+      "recall": 82.29,
+      "F1": 63.12,
+      "unchanged_BA": 79.87
+    },
+    "ensemble": {
+      "tn": 17730,
+      "fp": 4880,
+      "fn": 1185,
+      "tp": 5335,
+      "BA": 80.12,
+      "precision": 52.23,
+      "recall": 81.83,
+      "F1": 63.76,
+      "unchanged_BA": 80.15
+    },
+    "frames": {
+      "no_pose": 1932,
+      "unclear": 5640,
+      "level_up": 17830,
+      "down_visible": 6568
+    },
+    "scored": 33878,
+    "flags": 12886,
+    "flag_frames": 12006
+  },
+  "12": {
+    "tiles": 40007,
+    "poses": 38541,
+    "visual": {
+      "?": 7780,
+      "0": 24998,
+      "1": 5763,
+      "no_pose": 1466
+    },
+    "usable": 30116,
+    "positive": 5449,
+    "prior": {
+      "tn": 21604,
+      "fp": 3063,
+      "fn": 1753,
+      "tp": 3696,
+      "BA": 77.71,
+      "precision": 54.68,
+      "recall": 67.83,
+      "F1": 60.55,
+      "unchanged_BA": 77.72
+    },
+    "corrected": {
+      "tn": 21608,
+      "fp": 3059,
+      "fn": 1755,
+      "tp": 3694,
+      "BA": 77.7,
+      "precision": 54.7,
+      "recall": 67.79,
+      "F1": 60.55,
+      "unchanged_BA": 77.71
+    },
+    "native": {
+      "tn": 21804,
+      "fp": 2863,
+      "fn": 1758,
+      "tp": 3691,
+      "BA": 78.07,
+      "precision": 56.32,
+      "recall": 67.74,
+      "F1": 61.5,
+      "unchanged_BA": 78.08
+    },
+    "temporal": {
+      "tn": 21672,
+      "fp": 2995,
+      "fn": 1764,
+      "tp": 3685,
+      "BA": 77.74,
+      "precision": 55.16,
+      "recall": 67.63,
+      "F1": 60.76,
+      "unchanged_BA": 77.76
+    },
+    "combined": {
+      "tn": 21810,
+      "fp": 2857,
+      "fn": 1771,
+      "tp": 3678,
+      "BA": 77.96,
+      "precision": 56.28,
+      "recall": 67.5,
+      "F1": 61.38,
+      "unchanged_BA": 77.97
+    },
+    "tree": {
+      "tn": 21822,
+      "fp": 2845,
+      "fn": 1483,
+      "tp": 3966,
+      "BA": 80.63,
+      "precision": 58.23,
+      "recall": 72.78,
+      "F1": 64.7,
+      "unchanged_BA": 80.64
+    },
+    "ensemble": {
+      "tn": 21873,
+      "fp": 2794,
+      "fn": 1642,
+      "tp": 3807,
+      "BA": 79.27,
+      "precision": 57.67,
+      "recall": 69.87,
+      "F1": 63.19,
+      "unchanged_BA": 79.29
+    },
+    "frames": {
+      "no_pose": 1466,
+      "unclear": 6474,
+      "level_up": 18451,
+      "down_visible": 5589
+    },
+    "scored": 36508,
+    "flags": 9308,
+    "flag_frames": 8729
+  }
+}
