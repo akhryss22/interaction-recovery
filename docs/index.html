@@ -1,120 +1,90 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="An observational pilot on partner responses, return to shared activities and head posture in two episodes of Friends.">
-<title>After a display of embarrassment | Interaction study</title>
-<style>
-:root{--paper:#faf9f5;--ink:#182e32;--blue:#08635d;--copper:#a04323;--line:#c6cec7;--light:#edf2ed;--muted:#456067}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding:24px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.52 "Segoe UI",Arial,sans-serif}main,header,footer{width:min(1120px,90%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header{padding:22px 0;border-bottom:1px solid var(--ink);font-size:15px}nav{gap:24px}a{color:var(--blue);text-underline-offset:4px}nav a,header a{text-decoration:none}a:hover{text-decoration:underline;color:var(--copper)}header strong{font:600 19px Georgia}h1,h2,h3,p{margin:0}h1,h2,h3,.lead{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.12}h1{font-size:clamp(44px,5.45vw,77px);letter-spacing:-.042em;max-width:860px;margin:18px 0 24px}h2{font-size:clamp(32px,3.25vw,46px);letter-spacing:-.026em;margin:8px 0 20px}h3{font-size:27px;margin:0 0 14px}.meta,small,figcaption,.cite{color:var(--muted);font-size:14px}.cap{font:600 12px/1.55 Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--blue)}article{padding:52px 0 40px}article .meta{margin-top:16px}.lead{font-size:clamp(21px,2vw,26px);line-height:1.4;max-width:850px}
-section{border-top:1px solid var(--line);padding:36px 0 44px}.split{display:grid;grid-template-columns:1.85fr 1fr;gap:5%}aside{border-left:1px solid var(--line);padding-left:26px;align-self:end}aside p{margin-top:12px}p+p{margin-top:16px}.choices{display:flex;gap:7px 27px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:10px 0 22px}button,select{font:inherit;color:inherit;cursor:pointer;background:none;border:none;padding:0}button:hover{color:var(--copper)}.choices button{padding:10px 0;border-bottom:3px solid transparent}.choices [aria-pressed=true]{color:var(--blue);border-color:var(--blue);font-weight:650}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d48743;outline-offset:4px}.num,td,output{font-variant-numeric:tabular-nums}.num{font-family:Consolas,monospace;font-size:14px;color:var(--muted)}figure{margin:0}#plot{margin:16px 0 22px}.lane{display:grid;grid-template-columns:163px 1fr;align-items:center;font-size:14px}.track{height:33px;position:relative;background:repeating-linear-gradient(90deg,#d7dfd9 0 1px,transparent 1px 25%);border-bottom:1px solid #e0e5df;border-right:1px solid #d7dfd9}.track button{position:absolute;background:var(--blue);top:10px;height:13px;min-width:3px;z-index:1}.track button.pt{background:var(--copper);width:11px;height:11px;transform:translateX(-50%) rotate(45deg);top:11px}.track button:hover{outline:2px solid var(--ink)}.track:after{content:"";position:absolute;top:0;bottom:0;left:var(--x);border-left:1px dashed #142627;pointer-events:none}.lane span{line-height:1.2;padding-right:6px}.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin:6px 0 0 163px}input[type=range]{display:block;width:calc(100% - 160px);margin:6px 0 0 160px;accent-color:var(--blue)}output{display:block;background:var(--light);padding:12px 16px;min-height:72px;font-size:15px}.note{font-size:16px;margin-top:14px}.controls{display:flex;align-items:center;gap:16px}.controls button,.files{color:var(--blue);text-decoration:underline;text-underline-offset:4px;font-weight:600;font-size:15px}#clock{font:600 18px Consolas,monospace}.choices button,.files,summary{cursor:pointer}details{margin-top:17px;border-top:1px solid var(--line);padding-top:14px}summary{color:var(--blue);font-weight:600}details p{margin:12px 0}table{border-collapse:collapse;font-size:16px;width:100%;margin:15px 0 18px}th,td{text-align:right;border-bottom:1px solid var(--line);padding:11px 8px}th:first-child,td:first-child{text-align:left}thead{color:var(--blue)}.scroll{overflow:auto}tr:last-child td{font-weight:600}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:5%}.twocol p{max-width:55ch}.caption{margin:13px 0;font-size:15px;color:var(--muted)}video{display:block;width:100%;max-height:560px;background:#12202b}#media{margin:25px 0}#media img{width:100%}.visuals{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.visuals a{font-size:14px}footer{padding:20px 0 60px;border-top:1px solid var(--ink);font-size:14px}li{margin:9px 0}#intro{align-items:end}#study aside{align-self:start}.k{font-weight:650;color:var(--blue)}[hidden]{display:none!important}
-@media(max-width:820px){.split,.twocol{grid-template-columns:1fr;gap:28px}article{padding:34px 0}aside{padding-left:18px}nav{gap:14px}header{gap:10px}h1{font-size:45px}.lane{grid-template-columns:106px 1fr;font-size:12px}.track{height:36px}.axis{margin-left:106px;font-size:11px}input[type=range]{width:calc(100% - 103px);margin-left:103px}table{font-size:14px}th,td{padding:9px 6px}.choices{gap:3px 16px;font-size:15px}.visuals{grid-template-columns:1fr}.controls{gap:12px}.row{gap:9px}section{padding:28px 0}#clock{font-size:15px}}
-@media print{nav,.files,.controls,video,#attach{display:none}body{background:white;font-size:12pt}section,figure,table{break-inside:avoid}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-#viewer{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:start}#viewer>*{min-width:0}#media{margin:0}#media video{aspect-ratio:4/3}#media .row{margin-bottom:10px}#media h3{font-size:23px;margin:0}#viewer .lane{grid-template-columns:139px 1fr;font-size:13px}#viewer .axis{margin-left:139px}#viewer #seek{margin-left:136px;width:calc(100% - 136px)}#viewer .controls{gap:12px}#viewer #plot{margin:12px 0}#viewer .note{font-size:14px}#discussion{margin:22px 0 28px;padding:0 0 0 22px}#discussion h3{margin:7px 0}#discussion p{margin-top:6px}#gallery{border-top:1px solid var(--line);padding:20px 0 6px}#gallery select{border:1px solid var(--muted);padding:6px;font-size:16px;background:var(--paper)}#gallery .visuals{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}#gallery img{width:100%;display:block;margin-bottom:5px}#gallery .row{justify-content:start}#viewer .track{height:31px}#viewer .track button{min-width:5px}#error{color:var(--copper);margin-top:10px}#interfaces{display:flex;flex-wrap:wrap;gap:20px;margin-top:14px}.controls button{min-height:32px}#modelNote{margin-top:10px}
-@media(max-width:960px){#viewer{grid-template-columns:1fr;gap:16px}#viewer .lane{grid-template-columns:115px 1fr}#viewer .axis{margin-left:115px}#viewer #seek{margin-left:112px;width:calc(100% - 112px)}#media .row{gap:8px}}@media(max-width:650px){#gallery .visuals{grid-template-columns:1fr}#viewer .track{height:35px}#viewer .lane{font-size:12px}#gallery .row{gap:10px}}
-</style></head>
-<body><header><strong>Interaction research</strong><nav><a href="#study">Clips</a><a href="#methods">Methods</a><a href="#results">Findings</a><a href="#sources">References</a></nav></header>
-<main><article class="split" id="intro"><div><div class="cap">2026 APEC-URP &nbsp; / &nbsp; KAIST &nbsp; / &nbsp; Pilot study</div>
-<h1>After a display of embarrassment</h1>
-<p class="lead">Do partners resume a shared activity more often after a practical offer than after reassurance alone?</p>
-<p class="meta">Farah Najwa binti Syahrul Azlan, UPTM<br>Askia Khryss Roxas, Mapúa University</p></div>
-<aside><div class="cap">Abstract</div><p>We identified 16 possible displays in two episodes of <em>Friends</em>. Only one original partner clearly offered practical help. We found no comparable case of reassurance alone, so the difference in return rates remains unknown.</p><p>One intervention began while the display was still unfolding. It came from a third person.</p></aside></article>
-<section id="study"><div class="row"><div><div class="cap">Figure 1 &nbsp; / &nbsp; BORIS observations</div><h2>Four annotated clips</h2></div><a href="events.csv" download class="cite">Download event data (CSV)</a></div>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resuming a Shared Activity After a Display of Embarrassment in Scripted Interaction | APEC-URP 2026</title>
+<meta name="description" content="A pilot study of how partners respond to possible displays of embarrassment in two episodes of Friends. Explore four annotated clips, BORIS events and MediaPipe tracking.">
+<link rel="canonical" href="https://akhryss22.github.io/interaction-recovery/">
+<meta property="og:title" content="Resuming a Shared Activity After a Display of Embarrassment in Scripted Interaction">
+<meta property="og:description" content="See how a practical offer, a third-party response and the timing of a head dip affect the interpretation of an exchange.">
+<meta property="og:image" content="https://akhryss22.github.io/interaction-recovery/excerpts/E11_007-24982-source.jpg">
+<link rel="stylesheet" href="static/bulma.min.css">
+<link rel="stylesheet" href="static/index.css">
+<link rel="stylesheet" href="static/study.css">
+</head>
+<body>
+<main id="intro">
+<section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+<h1 class="title is-1 publication-title">Resuming a Shared Activity After a Display of Embarrassment in Scripted Interaction</h1>
+<div class="is-size-5 publication-authors">
+<span class="author-block">Farah Najwa binti Syahrul Azlan<sup>1</sup></span>
+<span class="author-block">Askia Khryss Roxas<sup>2</sup></span>
+</div>
+<p class="affiliations"><span><sup>1</sup>Universiti Poly-Tech Malaysia</span> <span><sup>2</sup>Mapúa University</span></p>
+<p class="lab">Cognitive Learning and Dynamics Lab, KAIST</p>
+<p class="venue">2026 APEC-URP &nbsp;·&nbsp; Pilot study</p>
+<div class="publication-links">
+<a class="external-link button is-normal is-rounded is-dark" href="#study"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>Annotated clips</a>
+<a class="external-link button is-normal is-rounded is-dark" href="https://github.com/akhryss22/interaction-recovery"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1-4-2-6-2m12 5v-3c0-1-.2-2-1-2.4 4-.5 7-2 7-6.6 0-1.5-.5-2.7-1.5-3.7.3-1 .3-2.2-.1-3.3-1.2-.1-2.6.4-4 1.4a14 14 0 0 0-6.8 0C7.2 3.4 5.8 2.9 4.6 3c-.4 1.1-.4 2.3-.1 3.3C3.5 7.3 3 8.5 3 10c0 4.6 3 6.1 7 6.6-.8.4-1 1.4-1 2.4v3"/></svg>GitHub</a>
+<a class="external-link button is-normal is-rounded is-dark" href="https://colab.research.google.com/github/akhryss22/interaction-recovery/blob/main/notebooks/pilot_analysis.ipynb"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8a5 5 0 1 0 0 8l4-8a5 5 0 1 1 0 8"/></svg>Google Colab</a>
+<a class="external-link button is-normal is-rounded is-dark" href="#results"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4m0 16h17M9 16v-5m5 5V5m5 11V9"/></svg>Results</a>
+</div></div></div></div></div></section>
+<section class="hero teaser" aria-label="Featured examples">
+<div class="container is-max-desktop"><div class="hero-body">
+<div class="examples">
+<a href="#study" data-case="1"><img width="1280" height="720" src="excerpts/E11_007-24982-source.jpg" alt="Phoebe hands Joey a guitar"><span>When does the lesson resume?</span></a>
+<a href="#study" data-case="0"><img width="1280" height="720" src="excerpts/E12_005-22235-source.jpg" alt="Monica reaches towards Chandler as he hesitates"><span>Who responds first?</span></a>
+</div>
+<p class="subtitle has-text-centered">Select a scene from <em>Friends</em> to inspect the exchange with synchronized behavioural annotations.</p>
+</div></div></section>
+<section class="section hero is-light" id="abstract">
+<div class="container is-max-desktop"><h2 class="title is-3 has-text-centered">Abstract</h2>
+<div class="abstract"><p>After a possible display of embarrassment, do two people resume their activity more often after a practical offer than after reassurance alone? We annotated 16 candidate incidents in two episodes of <em>Friends</em>. Only one original partner clearly offered practical help, and no comparable case involved reassurance alone. The pilot therefore cannot estimate a difference in return rates.</p>
+<p>The guitar lesson illustrates why the distinction matters. Joey had already asked to continue before Phoebe offered him the guitar. His willingness could explain both her offer and his later participation. We also examined when responses began and tested how well a posture classifier could locate lowered heads for review.</p></div>
+</div></section>
+<section id="study" class="section"><div class="container is-max-desktop"><h2 class="title is-3 has-text-centered">Annotated clips</h2>
 <div class="choices" id="choices" aria-label="Select a case"></div>
 <div id="viewer"><div id="media"></div><figure><div class="row"><div class="controls"><button id="toggle">Play clip</button><button id="reset">Reset</button><button id="focusTime">First reaction</button></div><span id="clock"></span></div>
 <div id="plot"></div><output id="eventText" aria-live="off"></output><figcaption class="note">Bars show intervals. Diamonds mark single events. Select a mark or move the slider to inspect the episode time in seconds.</figcaption></figure></div>
 <aside id="discussion"><div class="num" id="caseid"></div><h3 id="question"></h3><p id="casebody"></p><p id="judgement" class="k"></p></aside>
 <div id="gallery"><div class="row"><label for="frame"><strong>Frame comparison</strong></label><select id="frame"></select><button class="files" id="go">Show in clip</button></div><div class="visuals" id="stills"></div><p class="caption" id="modelNote"></p><div id="interfaces"><a target="_blank" rel="noopener" href="excerpts/boris.jpg">Open the BORIS observation</a><a target="_blank" rel="noopener" href="excerpts/events.jpg">See the full event list on screen</a></div></div>
-<details><summary>Event register for this excerpt</summary><div class="scroll"><table><thead><tr><th>Person</th><th>Code</th><th>Start (s)</th><th>Stop (s)</th></tr></thead><tbody id="rows"></tbody></table></div></details>
-</section>
-<section id="methods"><div class="cap">Methods</div><h2>What counts as a joint return?</h2>
+<details><summary>Event register for this excerpt</summary><div class="scroll"><table><thead><tr><th>Person</th><th>Code</th><th>Start (s)</th><th>Stop (s)</th></tr></thead><tbody id="rows"></tbody></table></div><a href="events.csv" download>Download events for the four clips (CSV)</a></details>
+</div></section>
+<section id="methods" class="section tint"><div class="container is-max-desktop"><div class="cap">Methods</div><h2 class="title is-3 has-text-centered">What counts as a joint return?</h2>
 <div class="twocol"><div><p>We screened Season 5, Episodes 11 and 12 in 61 segments. The segments helped us navigate the footage. The actions themselves set the boundaries of the four phases.</p><ol><li><strong>Context.</strong> Establish the public difficulty, the original partner and the activity the pair could resume.</li><li><strong>Display.</strong> Record visible and audible changes separately, including smiles, head lowering and speech hesitation.</li><li><strong>Response.</strong> Look for a directed action starting as early as display onset. Identify who responds.</li><li><strong>Return.</strong> Require a later contribution from each original partner to the same activity. A cut that conceals the ending leaves it unknown.</li></ol></div>
 <div><p>The 234 behavioural records include 20 display intervals. Grouping related actions across edits yielded 16 candidate incidents. Each describes portrayed behaviour. The characters’ internal feelings remain unknown.</p>
 <p>For the proposed comparison, practical help gives a concrete next action. Reassurance alone acknowledges the difficulty without suggesting one. We keep mixed responses separate.</p>
-<p>For each group, divide joint returns by all observable endings. Subtract the reassurance rate from the practical-offer rate. With no eligible reassurance case, that difference is undefined.</p></div></div></section>
-<section id="results"><div class="cap">Preliminary findings</div><h2>When did the first reaction begin?</h2>
+<p>For each group, divide joint returns by all observable endings. Subtract the reassurance rate from the practical-offer rate. With no eligible reassurance case, that difference is undefined.</p></div></div></div></section>
+<section id="results" class="section"><div class="container is-max-desktop"><div class="cap">Preliminary findings</div><h2 class="title is-3 has-text-centered">When did the first reaction begin?</h2>
 <div class="split"><div class="scroll"><table><caption class="cite">Table 1. First reactions by episode, one per candidate</caption><thead><tr><th>Episode</th><th>During</th><th>After</th><th>Uncertain</th><th>Missing</th><th>Total</th></tr></thead><tbody><tr><td>11</td><td>0</td><td>4</td><td>3</td><td>0</td><td>7</td></tr><tr><td>12</td><td>1</td><td>4</td><td>2</td><td>2</td><td>9</td></tr><tr><td>Both</td><td>1</td><td>8</td><td>5</td><td>2</td><td>16</td></tr></tbody></table></div>
-<aside><p>We could classify nine reactions. Eight began after the display. The single overlap depends on the boundary we chose. Counting Chandler’s earlier stammer alone would remove it.</p></aside></div>
-<p class="caption">An uncertain onset has a possible timestamp. A missing onset has no usable time. We kept both categories separate from an observed absence of response.</p></section>
-<section><div class="cap">Pose tracking</div><h2>Screening for downward head posture</h2>
+<aside><p>Four of the five tentative onsets fell before or within 0.07 seconds of the display’s end, so later reactions may have been easier to classify. We could classify nine reactions. Eight began after the display. The single overlap depends on the boundary we chose. Counting Chandler’s earlier stammer alone would remove it.</p></aside></div>
+<p class="caption">An uncertain onset has a possible timestamp. A missing onset has no usable time. We kept both categories separate from an observed absence of response.</p></div></section>
+<section id="pose" class="section tint"><div class="container is-max-desktop"><div class="cap">Pose tracking</div><h2 class="title is-3 has-text-centered">Screening for downward head posture</h2>
 <div class="twocol"><p>MediaPipe processed 63,950 frames. Multiple people can appear in one frame. Of 75,282 detections, 70,386 met the scoring criteria. A further 11,140 had unclear reference labels, leaving 59,246 for evaluation.</p><p>We trained on one episode and tested on the other, then reversed the split. Balanced accuracy averages recall and specificity. A score of at least 0.50 flags a downward pose for review.</p></div>
 <div class="scroll"><table><caption class="cite">Table 2. Cross-episode posture classification against visual reference labels</caption><thead><tr><th>Test episode</th><th>Evaluated poses</th><th>Logistic accuracy¹</th><th>Tree accuracy¹</th><th>Tree precision</th><th>Tree recall</th></tr></thead><tbody><tr><td>11</td><td>29,130</td><td>79.69%</td><td>79.83%</td><td>51.20%</td><td>82.29%</td></tr><tr><td>12</td><td>30,116</td><td>77.71%</td><td>80.63%</td><td>58.23%</td><td>72.78%</td></tr></tbody></table></div>
 <p class="caption">¹ Both accuracy columns use balanced accuracy. The comparison covers the original logistic model and the smoothed boosted trees.</p>
 <p>The trees found 270 additional downward poses with 218 fewer false alerts in Episode 12. In Episode 11 they found 78 more while adding 206 false alerts. Most reference labels came from 32 × 32 crops. We revisited 51 disputed poses at source scale and retained three as unclear.</p>
-<p>Both episodes informed model selection. A new episode and independent coding are needed to assess generalisation. Any later model of joint return should use only evidence available through the first response.</p></section>
-<section id="sources"><div class="cap">References and materials</div><h2>Research record</h2>
-<div class="twocol"><div><p><a href="https://github.com/akhryss22/interaction-recovery">Code, case records and analysis notebook</a></p>
+<p>Both episodes informed model selection. A new episode and independent coding are needed to assess generalisation. Any later model of joint return should use only evidence available through the first response.</p>
+<figure class="curves">
+<img src="static/precision-recall.png" loading="lazy" alt="Precision rises as recall falls at thresholds 0.30, 0.50 and 0.70 in both episodes.">
+<figcaption>In Episode 12, raising the threshold from 0.50 to 0.70 increases precision from 58.23% to 71.17%, but recall drops to 49.05%. A reviewer relying on those alerts would miss about half the downward poses.</figcaption></figure>
+<h3>What would a reviewer see?</h3>
+<p>Consecutive alerts can describe one sustained movement. Grouping adjacent flagged frames on each local track yielded 1,620 runs in Episode 11 and 1,222 in Episode 12. Of the latter, 346 contained a confirmed downward pose, 347 contained only negative references and 529 remained unresolved. These counts cannot establish whether the model saves review time.</p>
+<p><a href="https://colab.research.google.com/github/akhryss22/interaction-recovery/blob/main/notebooks/pilot_analysis.ipynb">Reproduce the timing, thresholds and alert counts in Google Colab ↗</a></p></div></section>
+<section id="sources" class="section"><div class="container is-max-desktop"><h2 class="title is-3 has-text-centered">References and materials</h2>
+<div class="twocol"><div><p><a href="https://github.com/akhryss22/interaction-recovery">GitHub repository</a> &nbsp; / &nbsp; <a href="https://github.com/akhryss22/interaction-recovery/blob/main/data/annotations/Case%20review.csv">Case register</a></p><p><a href="https://colab.research.google.com/github/akhryss22/interaction-recovery/blob/main/notebooks/pilot_analysis.ipynb">Pilot analysis in Colab</a> &nbsp; / &nbsp; <a href="https://github.com/akhryss22/interaction-recovery/blob/main/notebooks/posture.ipynb">Full training notebook</a></p>
 <p><a href="https://github.com/akhryss22/interaction-recovery/blob/main/data/annotations/Codebook.csv">BORIS codebook</a> &nbsp; / &nbsp; <a href="https://github.com/akhryss22/interaction-recovery/blob/main/results/results.json">All seven model comparisons</a></p>
 <p class="caption">Primary material from <em>Friends</em>, Season 5, Episodes 11 and 12. The research team reports exploratory findings from scripted interactions. The short excerpts illustrate specific coding decisions.</p></div>
-<div class="cite"><p><a href="https://doi.org/10.1037/0022-3514.68.3.441">Keltner (1995)</a>. Distinct displays of embarrassment, amusement and shame.</p><p><a href="https://doi.org/10.1177/14614456241241186">Yu &amp; Xin (2024)</a>. Responding to embarrassment-telling.</p><p><a href="https://doi.org/10.1038/s41598-025-94051-9">Šipka et al. (2025)</a>. Behavioural and acoustic modelling of embarrassment.</p><p><a href="https://doi.org/10.1111/2041-210X.12584">Friard &amp; Gamba (2016)</a>. BORIS event logging.</p></div></div></section></main>
-<footer class="row"><span>Cognitive Learning and Dynamics Lab, KAIST</span><a href="#intro">Back to the study</a></footer>
-<script>
-const D=[{"id":"E12_005","lo":916.979,"hi":931.994,"events":[["Doug","TRIGGER",918.25,null],["Chandler","HESITATION",920.74,921.68],["Doug","TRIGGER",924.24,null],["Chandler","GAZE_AVERSION",926.55,927.86],["Chandler","DISPLAY",926.572,927.907],["Chandler","HEAD_DOWN",926.572,927.907],["Chandler","HESITATION",926.86,927.3],["Monica","SUPPORT",927.114,null],["Monica","SUPPORT",927.44,null],["Monica","SUPPORT",928.99,null]],"kind":"overlap","on":926.572,"end":927.907,"react":927.114},{"id":"E11_007","lo":1005.985,"hi":1069.966,"events":[["Phoebe","TRIGGER",1007.55,null],["Joey","DISPLAY",1015.3,1026.56],["Joey","HESITATION",1015.6,1017.1],["Joey","APOLOGY",1017.1,null],["Joey","HESITATION",1018.85,1020.05],["Joey","HESITATION",1023.0,1023.6],["Joey","HEAD_DOWN",1025.15,1026.35],["Joey","HESITATION",1027.02,1027.61],["Phoebe","SUPPORT",1033.5,null],["Phoebe","SHARED",1039.56,null],["Joey","RETURN",1039.87,null],["Phoebe","UPTAKE",1041.2,null],["Joey","SHARED",1042.5,null],["Joey","SMILE",1042.5,1045.2],["Joey","HEAD_DOWN",1044.35,1045.55],["Joey","TRIGGER",1050.85,null],["Joey","HEAD_DOWN",1061.25,1064.2],["Joey","RETURN",1065.35,null],["Joey","SMILE",1066.35,1067.43],["Phoebe","UPTAKE",1067.22,null],["Joey","HEAD_DOWN",1067.58,1069.25]],"kind":"after","on":1015.3,"end":1026.56,"react":1033.5},{"id":"E11_001","lo":569.007,"hi":586.024,"events":[["Ross","TRIGGER",570.7,null],["Ross","DISPLAY",579.62,582.45],["Elizabeth","UNCLEAR",581.6,null],["Elizabeth","SMILE",581.6,583.5],["Ross","SMILE",581.7,582.5],["Ross","RETURN",584.15,null],["Ross","HESITATION",584.38,584.66],["Ross","HESITATION",585.5,586.16],["Ross","FACE_TOUCH",585.55,586.05]],"kind":"uncertain","on":579.62,"end":582.45,"react":581.6},{"id":"E12_004","lo":749.02,"hi":768.039,"events":[["Monica","DISPLAY",752.023,758.696],["Monica","SMILE",755.86,757.42],["Monica","LAUGHTER",756.09,756.39],["Monica","HESITATION",761.98,762.55],["Rachel","UNCLEAR",764.52,null],["Rachel","HESITATION",764.52,765.04]],"kind":"after","on":752.023,"end":758.696,"react":764.52}], $=id=>document.getElementById(id);
-const copy=[
-['The interruption','Who responds first?','Chandler hesitates during an exchange with Doug. Monica reaches at 927.114 s, then speaks at 927.440 s. The display ends at 927.907 s.','The reach precedes the end by 0.793 s. Monica is a third party, so this cannot establish a return with Doug.',22235],
-['The guitar lesson','When does the lesson resume?','Phoebe retrieves the guitar after Joey apologises. The handover belongs to the offer. Joey later asks about a chord at 1065.350 s and Phoebe replies at 1067.220 s.','The later exchange supports a provisional joint return. The guitar falls in between, complicating the interpretation.',24934],
-['The smile','Did a new smile begin?','Elizabeth is already smiling before Ross explains himself. The possible change at 581.600 s falls inside his display, but it may continue the earlier expression.','We retain the time and classify the onset as uncertain.',13943],
-['The bag','Why does Monica look down?','Monica handles a bag while explaining herself. A downward head position makes sense for this task. Rachel challenges the explanation at 764.520 s.','The first reaction follows the display. Head posture alone cannot identify embarrassment.',18136]]
-let idx=0,c,t,playing=false,then,timer,video
-const f=n=>n.toFixed(3),clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0'),code=x=>x.toLowerCase().replaceAll('_',' ')
-function stop(){playing=false;cancelAnimationFrame(timer);$('toggle').textContent='Play clip';if(video)video.pause()}
-function move(v,seek=true){
- t=Math.min(c.hi,Math.max(c.lo,v));$('seek').value=t;$('plot').style.setProperty('--x',pct(t));$('clock').textContent=f(t)+' s'
- let active=c.events.filter(x=>x[3]&&x[2]<=t&&t<x[3]),last=c.events.filter(x=>!x[3]&&x[2]<=t+.00001).at(-1)
- $('eventText').textContent=(active.length?active.map(x=>x[0]+' ('+code(x[1])+')').join(', '):'No active state')+'. '+(last?'Last point at '+f(last[2])+' s, '+last[0]+' ('+code(last[1])+').':'')
- if(video&&seek){const frame=Math.round((t-c.lo)*24000/1001);video.currentTime=t===c.lo?0:Math.min(c.hi-c.lo,frame*1001/24000+.004)}
-}
-function pct(n){return (n-c.lo)*100/(c.hi-c.lo)+'%'}
-function jump(n){stop();move(n)}
-function pick(i){stop();idx=i;c=D[i];let [label,head,body,result]=copy[i]
- Array.from($('choices').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
- $('caseid').textContent=c.id+'   /   '+clock(c.lo)+' – '+clock(c.hi);$('question').textContent=head;$('casebody').textContent=body;$('judgement').textContent=result
- let plot=$('plot');plot.replaceChildren();$('rows').replaceChildren()
- let map=new Map()
- for(const [person,k,a,b] of c.events){
- let key=person+' · '+code(k)
- if(!map.has(key)){let row=document.createElement('div');row.className='lane';row.innerHTML='<span></span><div class="track"></div>';row.firstChild.textContent=key;plot.append(row);map.set(key,row.lastChild)}
- let mark=document.createElement('button');mark.style.left=pct(a);mark.title=key+'  '+f(a)+(b?'–'+f(b):'')+' s';mark.setAttribute('aria-label',mark.title)
- if(b)mark.style.width=(Math.min(c.hi,b)-a)*100/(c.hi-c.lo)+'%';else mark.className='pt'
- mark.onclick=()=>jump(a);map.get(key).append(mark)
- let tr=$('rows').insertRow();for(let x of [person,k,f(a),b?f(b):'—'])tr.insertCell().textContent=x
- }
- plot.insertAdjacentHTML('beforeend','<div class="axis">'+[0,.25,.5,.75,1].map(x=>'<span>'+(c.lo+(c.hi-c.lo)*x).toFixed(1)+'</span>').join('')+'</div><input type="range" min="'+c.lo+'" max="'+c.hi+'" step="0.001" aria-label="Episode time in seconds" id="seek">')
- $('seek').oninput=e=>jump(+e.target.value);$('focusTime').textContent=i===2?'Possible onset':'First reaction';mount();move(c.lo);gallery()
-}
-const frames={"E11_001": [13881, 13943], "E11_007": [24598, 24934, 24982, 24999, 25541, 25586, 25593], "E12_004": [17959, 18044, 18121, 18136, 18214, 18309], "E12_005": [22214, 22227, 22235, 22246, 22250]}
-$('reset').onclick=()=>jump(c.lo);$('focusTime').onclick=()=>jump(c.react)
-$('toggle').onclick=()=>{if(video.paused){if(video.ended)move(c.lo);video.play().catch(()=>{$('error').hidden=false})}else video.pause()}
-function mount(track=false){
- const m=$('media'),id=c.id,file='excerpts/'+id+(track?'-tracking':'')+'.mp4'
- const old=video;video=null;if(old){old.pause();old.removeAttribute('src');old.load()}
- m.innerHTML='<div class="row"><h3>'+(track?'Posture tracking':'Behavioural annotation')+'</h3><button class="files" id="switch"></button></div><video controls playsinline preload="metadata"></video><p hidden id="error">Playback unavailable. <a target="_blank" rel="noopener">Open the MP4 directly</a></p><p class="caption">The clip includes the original audio. The last point stays on screen for reference.</p>'
- const player=video=m.querySelector('video')
- player.setAttribute('aria-label',copy[idx][0]+(track?' pose tracking':' behavioural annotations'))
- player.poster='excerpts/'+id+'-'+(track?22227:copy[idx][4])+'-'+(track?'pose':'events')+'.jpg'
- $('error').querySelector('a').href=file
- player.onerror=()=>{if(player===video)$('error').hidden=false}
- const sync=()=>{if(player===video)move(c.lo+player.currentTime,false)}
- function follow(){if(player!==video||player.paused)return;sync();timer=requestAnimationFrame(follow)}
- player.onplay=()=>{if(player===video){playing=true;$('toggle').textContent='Pause';follow()}}
- player.onseeked=()=>{if(player===video&&Math.abs(c.lo+player.currentTime-t)>.026)sync()}
- player.onpause=()=>{if(player===video){cancelAnimationFrame(timer);playing=false;$('toggle').textContent='Play clip';sync()}}
- player.src=file
- $('switch').hidden=idx!==0;$('switch').textContent=track?'Show BORIS annotations':'Show pose tracking'
- $('switch').onclick=()=>{const pos=t;stop();mount(!track);move(pos)}
-}
-function gallery(){
- const select=$('frame');select.replaceChildren()
- for(const n of frames[c.id])select.add(new Option('Frame '+n.toLocaleString('en-US'),n))
- select.value=idx===0?22227:copy[idx][4];$('interfaces').hidden=idx!==0
- select.onchange=()=>{
- let n=+select.value,box=$('stills');box.replaceChildren()
- for(const [tag,desc] of [['source','Source image'],['events','BORIS annotations'],['pose','MediaPipe and model scores']]){
-  const a=document.createElement('a');a.href='excerpts/'+c.id+'-'+n+'-'+tag+'.jpg';a.target='_blank';a.rel='noopener'
-  const im=new Image();im.alt=desc+' at frame '+n;im.src=a.href;im.loading='lazy';a.append(im,desc);box.append(a)
- }
- $('modelNote').textContent=({18136:'Correct detection. The visual label is down and the model score is 0.861.',17959:'Correct rejection. The visual label is level or up and the score is 0.048.',18214:'False alert. The model scores 0.772 for a head rated level or up.',18309:'Missed pose. The model scores 0.118 for a head rated down.',18044:'Unclear reference. The score is 0.822, but this pose does not enter the accuracy calculation.',22227:'At 927.114 s, the model flags Chandler (P0, 0.676). Monica (P1, 0.036) falls below the threshold.'})[n]||'Open any image at full size. Pose numbers refer to this frame only.'
- }
- select.onchange();$('go').onclick=()=>{jump(Math.round((.105+(+select.value-1)*1001/24000)*1000)/1000);$('viewer').scrollIntoView()}
-}
-copy.forEach(([title],i)=>{let b=document.createElement('button');b.textContent=title;b.onclick=()=>pick(i);$('choices').append(b)})
-pick(0)
-</script></body></html>
+<div class="cite"><p><a href="https://doi.org/10.1037/0022-3514.68.3.441">Keltner (1995)</a>. Distinct displays of embarrassment, amusement and shame.</p><p><a href="https://doi.org/10.1177/14614456241241186">Yu &amp; Xin (2024)</a>. Responding to embarrassment-telling.</p><p><a href="https://doi.org/10.1038/s41598-025-94051-9">Šipka et al. (2025)</a>. Behavioural and acoustic modelling of embarrassment.</p><p><a href="https://doi.org/10.1111/2041-210X.12584">Friard &amp; Gamba (2016)</a>. BORIS event logging.</p></div></div></div></section></main>
+<footer class="footer"><div class="container is-max-desktop has-text-centered">
+<p><a href="#intro">Back to top ↑</a></p>
+<p>This page adapts <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Eliahu Horwitz’s Academic Project Page Template</a>, based in part on <a href="https://nerfies.github.io/">Nerfies</a>. We modified the layout, annotation viewer and research sections. The adapted page design is licensed under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Third-party excerpts and images remain the property of their respective rights holders.</p>
+</div></footer>
+<script src="static/viewer.js"></script>
+</body>
+</html>
