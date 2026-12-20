@@ -1,6 +1,8 @@
 # Interaction after an awkward moment
 
-**APEC-URP · KAIST · Research proposal and preliminary analysis**
+**APEC-URP · KAIST · Preliminary research**
+
+[View the research website and explore four annotated cases](https://akhryss22.github.io/interaction-recovery/)
 
 *Friends*, Season 5, Episodes 11 and 12
 
@@ -61,4 +63,4 @@ The first check uses the archived results. The second checks the rebuilt tables 
 | [results](results/) | Reference metrics, individual pose labels and frame timelines |
 | [Data guide](DATA.md) | File keys, units, exclusions and instructions for relinking footage |
 
-The project is preliminary research. Keep the repository private while the team reviews the material. Access to the repository does not grant rights to distribute the source episodes.
+The project is preliminary research. The public website includes behavioural timelines and aggregate results. Video, screenshots and research documents stay separate. To view the clips on your own device, select the local evidence folder below the interactive timeline. Access to the repository does not grant rights to distribute the source episodes.
