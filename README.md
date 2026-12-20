@@ -1,4 +1,5 @@
-# Interaction after an awkward moment
+# From Embarrassment to Re-engagement: A Multimodal Analysis of Behavioural Displays and Interpersonal Responses in Scripted Social Interactions
+
 
 **APEC-URP · KAIST · Preliminary research**
 
@@ -6,9 +7,13 @@
 
 *Friends*, Season 5, Episodes 11 and 12
 
-When a character shows signs of embarrassment, does the original pair resume its activity more often after a practical offer than after reassurance alone?
+How do visible and vocal cues unfold around a public difficulty, who responds, and when do the original partners resume their activity?
 
-The pilot identified **16 candidate displays**. Only one original partner clearly offered a practical next step. No comparable reassurance-only case was available, so the difference in return rates remains undefined.
+**Pilot evidence.** Nine of 16 first display intervals included both visual and audible cues from the target. Only five had positive temporal overlap. We selected these incidents partly from behavioural cues and have no matched routine turns. These observations motivated three prospective tests.
+
+1. **H1.** Compare the occurrence of both channels after public difficulties and in matched routine turns selected independently of the cues.
+2. **H2.** Compare joint returns following supportive and clearly non-supportive first replies by the original partner. Record requests to continue before viewing the outcome. The earlier practical-offer versus reassurance-only comparison remains exploratory because the eligible counts were one and zero.
+3. **H3.** Test whether adding temporal features improves balanced accuracy over otherwise identical static inputs on unseen episodes. Evaluate score smoothing separately.
 
 [Case review](data/annotations/Case%20review.csv) · [Behavioural codebook](data/annotations/Codebook.csv)
 
@@ -23,7 +28,7 @@ The [234 behavioural records](data/annotations/Events.csv) include multiple acti
 
 ## Reproduce the pilot results
 
-[Open the pilot analysis in Google Colab](https://colab.research.google.com/github/akhryss22/interaction-recovery/blob/main/notebooks/pilot_analysis.ipynb) or [inspect the notebook](notebooks/pilot_analysis.ipynb). Run all cells on CPU to reproduce the timing table, threshold comparison and consecutive alerts from the public CSV files. The notebook evaluates saved predictions. For model fitting, use the full notebook linked below.
+[Open the pilot analysis in Google Colab](https://colab.research.google.com/github/akhryss22/interaction-recovery/blob/main/notebooks/pilot_analysis.ipynb) or [inspect the notebook](notebooks/pilot_analysis.ipynb). Run all cells on CPU to reproduce cue combinations, the timing table, threshold comparison and consecutive alerts from the public CSV files. The notebook evaluates saved predictions. For model fitting, use the full notebook linked below.
 
 ## Posture classification
 

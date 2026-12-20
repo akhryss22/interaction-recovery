@@ -192,3 +192,13 @@ main>.hero:first-child .hero-body{padding:2rem 1rem 1.3rem}
 body{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* Study questions */
+.title.publication-title{font-size:clamp(31px,4.1vw,48px)!important}
+.publication-title span{display:block;max-width:800px;margin:.75rem auto 0;line-height:1.26;font-weight:550;font-size:clamp(20px,2vw,26px);letter-spacing:-.015em;color:#40526c}
+#questions .container{max-width:830px}
+#questions article{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1.3rem}
+#questions h3{margin-top:0}
+#questions p+p{margin-top:.5rem}
+#results h3{margin-top:1.5rem}
+#results .scroll{overflow-x:auto}
+@media(max-width:500px){.publication-title{hyphens:manual}.publication-title span{font-size:18px}}
