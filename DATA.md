@@ -2,7 +2,7 @@
 
 ## Inspect a case
 
-Open `data/annotations/Reviewed.boris` in BORIS. Relink the two files by basename to your own copies of the 720p episodes. The repository excludes the footage, audio, subtitles, extracted images and local absolute paths. If your edition has a different lead-in, verify the clock before interpreting an event.
+Open `data/annotations/Reviewed.boris` in BORIS. Relink the two files by basename to your own copies of the 720p episodes. The website includes selected clips with audio and still images under docs/excerpts. Full episodes and local absolute paths remain outside the repository. If your edition has a different lead-in, verify the clock before interpreting an event.
 
 Filter `Events.csv` to a case ID such as E12_005. Each row describes a point event or a state interval. Start and stop are seconds on the source clock. Point events have no stop. The 20 display intervals collapse to 16 candidates because some actions continue across edits.
 

@@ -63,4 +63,4 @@ The first check uses the archived results. The second checks the rebuilt tables 
 | [results](results/) | Reference metrics, individual pose labels and frame timelines |
 | [Data guide](DATA.md) | File keys, units, exclusions and instructions for relinking footage |
 
-The project is preliminary research. The public website includes behavioural timelines and aggregate results. Video, screenshots and research documents stay separate. To view the clips on your own device, select the local evidence folder below the interactive timeline. Access to the repository does not grant rights to distribute the source episodes.
+The project is preliminary research. The [interactive gallery](https://akhryss22.github.io/interaction-recovery/#study) pairs short video excerpts with the annotation timelines. Choose a frame to compare the original image, BORIS events and pose scores. The research documents remain private. Access to the repository does not grant rights to distribute the source episodes.
