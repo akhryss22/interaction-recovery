@@ -21,6 +21,10 @@ The pilot identified **16 candidate displays**. Only one original partner clearl
 
 The [234 behavioural records](data/annotations/Events.csv) include multiple actions per case. Behavioural phases follow the action without fixed time limits.
 
+## Reproduce the pilot results
+
+[Open the pilot analysis in Google Colab](https://colab.research.google.com/github/akhryss22/interaction-recovery/blob/main/notebooks/pilot_analysis.ipynb) or [inspect the notebook](notebooks/pilot_analysis.ipynb). Run all cells on CPU to reproduce the timing table, threshold comparison and consecutive alerts from the public CSV files. The notebook evaluates saved predictions. For model fitting, use the full notebook linked below.
+
 ## Posture classification
 
 The separate ML task predicts whether a visible head inclines toward the chest. Each model trained on one episode and was evaluated on the other. Balanced accuracy averages sensitivity and specificity.
